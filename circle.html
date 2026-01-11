@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+/* Full-screen center */
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;    
+  align-items: center;        
+}
+
+/* Circle */
+.circle {
+  width: 40px;
+  height: 40px;
+  background-color: red;
+  border-radius: 50%;
+  animation: jump 0.5s infinite ease-in-out,
+             colorChange 0.6s infinite linear;
+}
+
+/* Very HIGH jump */
+@keyframes jump {
+  0%   { transform: translateY(0); }
+  40%  { transform: translateY(-120px); }  /* VERY high */
+  100% { transform: translateY(0); }
+}
+
+/* Color change */
+@keyframes colorChange {
+  0%   { background-color: red; }
+  25%  { background-color: blue; }
+  50%  { background-color: purple; }
+  75%  { background-color: orange; }
+  100% { background-color: red; }
+}
+</style>
+</head>
+<body>
+
+<div class="circle"></div>
+
+</body>
+</html>
+ 

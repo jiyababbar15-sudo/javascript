@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxurious Cars Parallax</title>
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Jost:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Jost", sans-serif;
+        scroll-behavior: smooth;
+      }
+
+      body {
+        color: #fff;
+      }
+
+      /* ---------- NAVBAR ---------- */
+      nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 15px 0;
+        display: flex;
+        justify-content: center;
+        backdrop-filter: blur(6px);
+        z-index: 1000;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 40px;
+      }
+
+      nav ul li a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 18px;
+        letter-spacing: 1px;
+        transition: color 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: gold;
+      }
+
+      /* ---------- PARALLAX SECTIONS ---------- */
+      section {
+        width: 100%;
+        height: 100vh;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        background-position: center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-blend-mode: darken;
+        background-color: rgba(0, 0, 0, 0.3);
+      }
+
+      h1 {
+        font-size: 70px;
+        font-weight: 700;
+        text-transform: uppercase;
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+        letter-spacing: 2px;
+      }
+
+      p {
+        font-size: 22px;
+        font-weight: 400;
+        letter-spacing: 1px;
+      }
+
+      .content {
+        background: rgba(0, 0, 0, 0.4);
+        padding: 40px;
+        border-radius: 12px;
+      }
+
+      /* ---------- BACKGROUNDS ---------- */
+      #lamborghini {
+        background-image: url("https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg?auto=compress&cs=tinysrgb&w=1600");
+      }
+
+      #bugatti {
+        background-image: url("https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg?auto=compress&cs=tinysrgb&w=1600");
+      }
+
+      #porsche {
+        background-image: url("https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg?auto=compress&cs=tinysrgb&w=1600");
+      }
+
+      #end {
+        background-image: linear-gradient(to right, #000, #222);
+        background-attachment: scroll;
+      }
+
+      /* ---------- RESPONSIVE ---------- */
+      @media (max-width: 768px) {
+        section {
+          background-attachment: scroll;
+          background-size: cover;
+        }
+
+        h1 {
+          font-size: 48px;
+        }
+
+        p {
+          font-size: 18px;
+        }
+
+        nav ul {
+          gap: 20px;
+        }
+
+        nav ul li a {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <ul>
+        <li><a href="#lamborghini">Lamborghini</a></li>
+        <li><a href="#bugatti">Bugatti</a></li>
+        <li><a href="#porsche">Porsche</a></li>
+        <li><a href="#end">About</a></li>
+      </ul>
+    </nav>
+
+    <!-- SECTIONS -->
+    <section id="lamborghini">
+      <div class="content">
+        <h1>Lamborghini</h1>
+        <p>Power. Passion. Perfection.</p>
+      </div>
+    </section>
+
+    <section id="bugatti">
+      <div class="content">
+        <h1>Bugatti</h1>
+        <p>The Ultimate Expression of Speed and Luxury.</p>
+      </div>
+    </section>
+
+    <section id="porsche">
+      <div class="content">
+        <h1>Porsche</h1>
+        <p>Timeless Design. Unmatched Performance.</p>
+      </div>
+    </section>
+
+    <section id="end">
+      <div class="content">
+        <h1>Luxurious Cars</h1>
+        <p>Where Speed Meets Elegance.</p>
+      </div>
+    </section>
+  </body>
+</html>
